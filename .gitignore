@@ -1,0 +1,8 @@
+node_modules
+dist
+.DS_Store
+*.log
+.shot-port
+.cache
+.vite
+tmp-shots

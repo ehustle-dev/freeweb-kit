@@ -1,0 +1,171 @@
+/* 8 colour sets - themed only via CSS custom properties.
+   Avoid cream + terracotta / purple gradient "AI defaults". */
+
+:root,
+[data-theme="trade-dark"] {
+  --color-deep: #12151a;
+  --color-deep-2: #1c222b;
+  --color-light: #f3f5f7;
+  --color-muted: #9aa3ad;
+  --color-accent: #e8a317;
+  --color-accent-contrast: #12151a;
+  --color-surface: #ffffff;
+  --color-surface-2: #e8ecf0;
+  --color-border: #d5dce5;
+  --color-text: #161a20;
+  --color-text-on-deep: #f3f5f7;
+  --color-focus: #e8a317;
+  --hero-scrim: linear-gradient(
+    to top,
+    rgba(18, 21, 26, 0.92) 0%,
+    rgba(18, 21, 26, 0.55) 55%,
+    rgba(18, 21, 26, 0.15) 100%
+  );
+}
+
+[data-theme="warm-rustic"] {
+  --color-deep: #2a2118;
+  --color-deep-2: #3a2e22;
+  --color-light: #f6f1e8;
+  --color-muted: #8a7b6a;
+  --color-accent: #4f6b4a;
+  --color-accent-contrast: #f6f1e8;
+  --color-surface: #fffaf3;
+  --color-surface-2: #ebe3d6;
+  --color-border: #d7cdb8;
+  --color-text: #2a2118;
+  --color-text-on-deep: #f6f1e8;
+  --color-focus: #4f6b4a;
+  --hero-scrim: linear-gradient(
+    to top,
+    rgba(42, 33, 24, 0.92) 0%,
+    rgba(42, 33, 24, 0.55) 55%,
+    rgba(42, 33, 24, 0.18) 100%
+  );
+}
+
+[data-theme="soft-feminine"] {
+  --color-deep: #4a3542;
+  --color-deep-2: #5c4453;
+  --color-light: #faf6f8;
+  --color-muted: #9a8792;
+  --color-accent: #c4788f;
+  --color-accent-contrast: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-2: #f3e8ed;
+  --color-border: #e5d4db;
+  --color-text: #3a2a33;
+  --color-text-on-deep: #faf6f8;
+  --color-focus: #c4788f;
+  --hero-scrim: linear-gradient(
+    to top,
+    rgba(74, 53, 66, 0.9) 0%,
+    rgba(74, 53, 66, 0.5) 55%,
+    rgba(74, 53, 66, 0.15) 100%
+  );
+}
+
+[data-theme="neon-loud"] {
+  --color-deep: #07080c;
+  --color-deep-2: #12141c;
+  --color-light: #f4f7ff;
+  --color-muted: #8b93a7;
+  --color-accent: #d6ff3c;
+  --color-accent-contrast: #07080c;
+  --color-surface: #10121a;
+  --color-surface-2: #1a1e2a;
+  --color-border: #2c3348;
+  --color-text: #eef2ff;
+  --color-text-on-deep: #f4f7ff;
+  --color-focus: #ff3dce;
+  --hero-scrim: linear-gradient(
+    to top,
+    rgba(7, 8, 12, 0.94) 0%,
+    rgba(7, 8, 12, 0.6) 55%,
+    rgba(7, 8, 12, 0.2) 100%
+  );
+}
+
+[data-theme="coastal"] {
+  --color-deep: #16324f;
+  --color-deep-2: #1e4064;
+  --color-light: #f4f7fa;
+  --color-muted: #7a8b9a;
+  --color-accent: #2f8f9d;
+  --color-accent-contrast: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-2: #e7eef3;
+  --color-border: #c9d6e0;
+  --color-text: #142536;
+  --color-text-on-deep: #f4f7fa;
+  --color-focus: #2f8f9d;
+  --hero-scrim: linear-gradient(
+    to top,
+    rgba(22, 50, 79, 0.92) 0%,
+    rgba(22, 50, 79, 0.55) 55%,
+    rgba(22, 50, 79, 0.18) 100%
+  );
+}
+
+[data-theme="forest"] {
+  --color-deep: #1b2a22;
+  --color-deep-2: #24362c;
+  --color-light: #f3f6f2;
+  --color-muted: #7d8c82;
+  --color-accent: #b87333;
+  --color-accent-contrast: #1b2a22;
+  --color-surface: #ffffff;
+  --color-surface-2: #e4ebe5;
+  --color-border: #c7d2ca;
+  --color-text: #17231d;
+  --color-text-on-deep: #f3f6f2;
+  --color-focus: #b87333;
+  --hero-scrim: linear-gradient(
+    to top,
+    rgba(27, 42, 34, 0.92) 0%,
+    rgba(27, 42, 34, 0.55) 55%,
+    rgba(27, 42, 34, 0.18) 100%
+  );
+}
+
+[data-theme="ink-paper"] {
+  --color-deep: #111111;
+  --color-deep-2: #222222;
+  --color-light: #f7f7f5;
+  --color-muted: #6f6f6f;
+  --color-accent: #c1121f;
+  --color-accent-contrast: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-2: #ecece8;
+  --color-border: #d4d4cf;
+  --color-text: #111111;
+  --color-text-on-deep: #f7f7f5;
+  --color-focus: #c1121f;
+  --hero-scrim: linear-gradient(
+    to top,
+    rgba(17, 17, 17, 0.92) 0%,
+    rgba(17, 17, 17, 0.55) 55%,
+    rgba(17, 17, 17, 0.18) 100%
+  );
+}
+
+[data-theme="sunset"] {
+  --color-deep: #3a1d2e;
+  --color-deep-2: #4a2740;
+  --color-light: #fff8f1;
+  --color-muted: #9a7f88;
+  --color-accent: #e09f3e;
+  --color-accent-contrast: #3a1d2e;
+  --color-surface: #ffffff;
+  --color-surface-2: #f5e6da;
+  --color-border: #e4d0c0;
+  --color-text: #2e1523;
+  --color-text-on-deep: #fff8f1;
+  --color-focus: #e09f3e;
+  --hero-scrim: linear-gradient(
+    to top,
+    rgba(58, 29, 46, 0.92) 0%,
+    rgba(58, 29, 46, 0.55) 55%,
+    rgba(58, 29, 46, 0.18) 100%
+  );
+}

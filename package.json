@@ -1,0 +1,31 @@
+{
+  "name": "freeweb-kit",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "FreeWeb starter kit - reusable Vite multi-page parts for client sites",
+  "scripts": {
+    "fonts": "node scripts/copy-fonts.mjs",
+    "predev": "npm run fonts",
+    "prebuild": "npm run fonts",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@fontsource/cormorant-garamond": "^5.2.5",
+    "@fontsource/dm-sans": "^5.2.5",
+    "@fontsource/libre-baskerville": "^5.2.5",
+    "@fontsource/lilita-one": "^5.2.5",
+    "@fontsource/lora": "^5.2.5",
+    "@fontsource/mulish": "^5.2.5",
+    "@fontsource/nunito": "^5.2.5",
+    "@fontsource/outfit": "^5.2.5",
+    "@fontsource/pacifico": "^5.2.5",
+    "@fontsource/roboto-slab": "^5.2.5",
+    "@fontsource/source-sans-3": "^5.2.5",
+    "@fontsource/source-serif-4": "^5.2.5",
+    "vite": "^6.3.5",
+    "vite-plugin-handlebars": "^2.0.0"
+  }
+}

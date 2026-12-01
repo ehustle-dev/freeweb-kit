@@ -1,0 +1,26 @@
+<form class="form quote-form-compact" name="quote" novalidate>
+  <p class="quote-form-compact__title">Request a quote</p>
+  <div class="form__field">
+    <label for="quote-name">Name</label>
+    <input id="quote-name" name="name" type="text" autocomplete="name" required placeholder=" ">
+  </div>
+  <div class="form__field">
+    <label for="quote-phone">Phone</label>
+    <input id="quote-phone" name="phone" type="tel" autocomplete="tel" required placeholder=" ">
+  </div>
+  <div class="form__field">
+    <label for="quote-service">Service</label>
+    <select id="quote-service" name="service" required>
+      <option value="">Choose one</option>
+      <option>General service</option>
+      <option>Call-out</option>
+      <option>Other</option>
+    </select>
+  </div>
+  <div class="form__field">
+    <label for="quote-message">Details</label>
+    <textarea id="quote-message" name="message" rows="3" placeholder="What do you need help with?"></textarea>
+    <p class="form__hint">We will call you back on a business day.</p>
+  </div>
+  <button class="btn btn--primary" type="submit">Get a quote</button>
+</form>

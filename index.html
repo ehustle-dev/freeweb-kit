@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en" class="modern-sans" data-theme="trade-dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FreeWeb Kit - reusable parts demo</title>
+    <meta
+      name="description"
+      content="Starter kit demo for FreeWeb sites: heroes, sections, navs, footers, forms, fonts and colour themes."
+    />
+    <link rel="stylesheet" href="./fonts/serif-classic.css" />
+    <link rel="stylesheet" href="./fonts/modern-sans.css" />
+    <link rel="stylesheet" href="./fonts/slab-trade.css" />
+    <link rel="stylesheet" href="./fonts/brush-script.css" />
+    <link rel="stylesheet" href="./fonts/bubbly-fun.css" />
+    <link rel="stylesheet" href="./fonts/elegant-editorial.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="kit-bar">
+      <div class="kit-bar__inner">
+        <p class="kit-bar__title">FreeWeb Kit demo</p>
+        <div class="kit-bar__controls">
+          <label>
+            Theme
+            <select data-theme-select aria-label="Colour theme">
+              <option value="trade-dark">trade-dark</option>
+              <option value="warm-rustic">warm-rustic</option>
+              <option value="soft-feminine">soft-feminine</option>
+              <option value="neon-loud">neon-loud</option>
+              <option value="coastal">coastal</option>
+              <option value="forest">forest</option>
+              <option value="ink-paper">ink-paper</option>
+              <option value="sunset">sunset</option>
+            </select>
+          </label>
+          <label>
+            Font
+            <select data-font-select aria-label="Font pairing">
+              <option value="modern-sans">modern-sans</option>
+              <option value="serif-classic">serif-classic</option>
+              <option value="slab-trade">slab-trade</option>
+              <option value="brush-script">brush-script</option>
+              <option value="bubbly-fun">bubbly-fun</option>
+              <option value="elegant-editorial">elegant-editorial</option>
+            </select>
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <p class="kit-label">nav-bar</p>
+    {{> navs/nav-bar }}
+
+    <main id="main" class="kit-stack">
+      <p class="kit-label">hero-photo</p>
+      {{> heroes/hero-photo }}
+
+      <p class="kit-label">hero-split</p>
+      {{> heroes/hero-split }}
+
+      <p class="kit-label">hero-brand</p>
+      {{> heroes/hero-brand }}
+
+      <p class="kit-label">hero-video</p>
+      {{> heroes/hero-video }}
+
+      <p class="kit-label">services-grid</p>
+      {{> sections/services-grid }}
+
+      <p class="kit-label">process-journey</p>
+      {{> sections/process-journey }}
+
+      <p class="kit-label">gallery</p>
+      {{> sections/gallery }}
+
+      <p class="kit-label">about-split</p>
+      {{> sections/about-split }}
+
+      <p class="kit-label">reviews</p>
+      {{> sections/reviews }}
+
+      <p class="kit-label">faq</p>
+      {{> sections/faq }}
+
+      <p class="kit-label">service-areas</p>
+      {{> sections/service-areas }}
+
+      <p class="kit-label">video-embed</p>
+      {{> sections/video-embed }}
+
+      <p class="kit-label">socials-follow</p>
+      {{> sections/socials-follow }}
+
+      <p class="kit-label">cta-band</p>
+      {{> sections/cta-band }}
+
+      <p class="kit-label">contact-form</p>
+      <section class="section section--surface" id="contact">
+        <div class="container container--narrow">
+          <div class="section__head">
+            <h2>Contact</h2>
+            <p>Show the phone number once under a plain heading. Call and quote stay different actions.</p>
+            <p><a class="phone-link" href="tel:+61000000000">00 0000 0000</a></p>
+          </div>
+          {{> forms/contact-form }}
+        </div>
+      </section>
+
+      <p class="kit-label">nav-centered</p>
+      {{> navs/nav-centered }}
+
+      <p class="kit-label">footer-columns</p>
+      {{> footers/footer-columns }}
+
+      <p class="kit-label">footer-simple</p>
+      {{> footers/footer-simple }}
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

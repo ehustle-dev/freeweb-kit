@@ -1,0 +1,40 @@
+<header class="nav-bar" data-nav-bar>
+  <div class="nav-bar__inner">
+    <a class="nav-bar__brand" href="./">
+      <img class="nav-bar__logo" src="./images/sample-logo.svg" width="40" height="40" alt="">
+      <span>Business Name</span>
+    </a>
+
+    <button
+      class="nav-bar__toggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="nav-bar-panel"
+      data-nav-toggle
+    >
+      <span class="sr-only">Menu</span>
+      <span class="nav-bar__toggle-lines" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </span>
+    </button>
+
+    <div class="nav-bar__panel" id="nav-bar-panel">
+      <ul class="nav-bar__links">
+        <li><a href="./">Home</a></li>
+        <li><a href="./#services">Services</a></li>
+        <li><a href="./#contact">Contact Us</a></li>
+      </ul>
+      <div class="nav-bar__actions nav-bar__actions--mobile">
+        <a class="phone-link" href="tel:+61000000000">00 0000 0000</a>
+        <a class="btn btn--primary" href="./#contact">Get a quote</a>
+      </div>
+    </div>
+
+    <div class="nav-bar__actions nav-bar__actions--desktop">
+      <a class="phone-link" href="tel:+61000000000">00 0000 0000</a>
+      <a class="btn btn--primary" href="./#contact">Get a quote</a>
+    </div>
+  </div>
+</header>

@@ -1,0 +1,27 @@
+﻿/* Pairing: Pacifico (script display) + Lora (warm serif body) */
+@font-face {
+  font-family: "Pacifico";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("./pacifico/pacifico-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Lora";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("./lora/lora-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Lora";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("./lora/lora-latin-600-normal.woff2") format("woff2");
+}
+
+html.brush-script {
+  --font-display: "Pacifico", "Segoe Script", cursive;
+  --font-body: "Lora", Georgia, serif;
+}
